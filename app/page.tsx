@@ -1,65 +1,50 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+    <main className="min-h-screen bg-white text-gray-900">
+      <section className="max-w-3xl mx-auto px-6 py-24 text-center">
+        <h1 className="text-5xl font-bold tracking-tight">Your prompts, locally yours.</h1>
+        <p className="mt-4 text-lg text-gray-600">
+          PromptVault saves, searches, and inserts AI prompts on any site. No account.
+          No paywall on the prompts you write. Hotkey: <kbd className="px-2 py-1 border rounded">⌘⇧P</kbd>.
+        </p>
+        <div className="mt-8 flex gap-3 justify-center">
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
+            href="https://chromewebstore.google.com/detail/REPLACE_WITH_EXTENSION_ID"
+            className="px-5 py-2 bg-indigo-600 text-white rounded-lg font-medium hover:bg-indigo-700"
+          >Add to Chrome</a>
           <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            href="https://microsoftedge.microsoft.com/addons/detail/REPLACE_WITH_PRODUCT_ID"
+            className="px-5 py-2 border border-gray-300 rounded-lg font-medium hover:bg-gray-50"
+          >Add to Edge</a>
         </div>
-      </main>
-    </div>
-  );
+        <p className="mt-12 text-sm text-gray-400">
+          (Demo GIF will go here — placeholder until v1.0.0 ships and screenshots are captured.)
+        </p>
+      </section>
+
+      <section className="max-w-3xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-6">
+        <div>
+          <h3 className="font-semibold">No account</h3>
+          <p className="text-sm text-gray-600 mt-1">Install and use. No signup. Ever.</p>
+        </div>
+        <div>
+          <h3 className="font-semibold">No telemetry</h3>
+          <p className="text-sm text-gray-600 mt-1">Zero tracking, zero network calls.</p>
+        </div>
+        <div>
+          <h3 className="font-semibold">Open source</h3>
+          <p className="text-sm text-gray-600 mt-1">MIT licensed. Audit the code yourself.</p>
+        </div>
+      </section>
+
+      <footer className="max-w-3xl mx-auto px-6 py-8 text-sm text-gray-500 border-t border-gray-200 mt-12 flex justify-between">
+        <span>PromptVault © {new Date().getFullYear()}</span>
+        <span className="space-x-4">
+          <a href="/privacy" className="hover:text-gray-900">Privacy</a>
+          <a href="/terms" className="hover:text-gray-900">Terms</a>
+          <a href="https://github.com" className="hover:text-gray-900">GitHub</a>
+        </span>
+      </footer>
+    </main>
+  )
 }
